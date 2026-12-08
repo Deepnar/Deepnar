@@ -1,7 +1,6 @@
 <h1 align="center">Deepesh Sonar</h1>
 
 <p align="center">
-  <b>I build systems, then try to break my own claims about them.</b>
 </p>
 <p align="center">
   <a href="https://deepnar-workstation.vercel.app"><img src="https://img.shields.io/badge/Portfolio-111827?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio"></a>
