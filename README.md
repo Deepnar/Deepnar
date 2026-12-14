@@ -71,7 +71,7 @@ Some changes are small compatibility fixes. Others turn into longer debugging se
 
 ### ⚙️ Stuff I use
 
-Python · Java  · PyTorch · FastAPI · PostgreSQL · pgvector · Redis · OR-Tools · Docker · Linux
+Python · Java  · PyTorch · Rust · FastAPI · PostgreSQL · pgvector · Redis · OR-Tools · Docker · Linux
 
 I run Arch, self-host some of my tooling, experiment with local models, and spend an unreasonable amount of time turning configuration problems into projects.
 
