@@ -25,15 +25,24 @@ Some projects become research. Some become tools. Some exist because I wanted to
 ### 📄 Current research
 
 <p>
-  <a href="https://arxiv.org/abs/2609.16730">
-    <img src="https://img.shields.io/badge/arXiv-B31B1B?style=flat-square&logo=arxiv&logoColor=white" alt="arXiv">
+  <a href="https://arxiv.org/abs/2612.34986">
+    <img src="https://img.shields.io/badge/arXiv-2612.34986-B31B1B?style=flat-square&logo=arxiv&logoColor=white" alt="arXiv:2612.34986">
   </a>
-  <b>LSREP: A Longitudinal State-Replay Protocol for Evaluating Conversational Memory, with ICE v2 as an Audited Local-First Architecture</b>
+  <b>Rashomon Recall: What Makes a Memory System Win, Architecture or Benchmark?</b> (2026)
 </p>
 
-LSREP is a longitudinal evaluation protocol for conversational memory. It treats memory as something that evolves over time rather than as a static retrieval problem, using ordered replay, repeated probes, evolving reference answers, lifecycle schedules, and mechanism-fidelity auditing.
+The same AI memory, unchanged, wins on one benchmark and loses on another. I took one memory and one test apart to find out why. What decides it is mostly whose words a question asks about: the user's short message, or the assistant's long reply.
 
-The work grew out of building and evaluating ICE, but the larger question interested me more:
+<p>
+  <a href="https://arxiv.org/abs/2609.16730">
+    <img src="https://img.shields.io/badge/arXiv-2609.16730-B31B1B?style=flat-square&logo=arxiv&logoColor=white" alt="arXiv:2609.16730">
+  </a>
+  <b>LSREP: A Longitudinal State-Replay Protocol for Evaluating Conversational Memory, with ICE v2 as an Audited Local-First Architecture</b> (2026)
+</p>
+
+A way to test a memory while the conversation grows: replay it turn by turn, ask the same questions again later, and change the answer key when the facts change.
+
+Both grew out of building ICE, but the larger question interested me more:
 
 **How do you know whether a system actually behaves the way its architecture says it does?**
 
@@ -41,9 +50,9 @@ The work grew out of building and evaluating ICE, but the larger question intere
 
 | Project | What it is |
 | --- | --- |
-| **[ICE](https://github.com/Deepnar/ice)** | A local-first conversational memory system built around typed memory, retrieval fusion, evolving state, and evaluation that traces which mechanisms actually affected the final result. |
+| **[ICE](https://github.com/Deepnar/ice-research)** | A local-first memory for AI chats. Every part has a switch, so each one can be measured instead of assumed. An installable version is being built. |
+| **[LSREP](https://github.com/Deepnar/lsrep)** | The test as a tool: connect any AI memory and see what it still gets right as the conversation grows and the facts change. The first check needs no model at all. |
 | **[Presentation Forge](https://github.com/Deepnar/presentation-forge)** | A self-hosted presentation and report generator with PPTX/DOCX export, deterministic themes, local-model support, BYOK providers, and a Docker-first setup. |
-| **[timetable-generator](https://github.com/Deepnar/timetable-generator)** | A constraint-driven scheduling system using OR-Tools CP-SAT alongside a greedy solver, designed around explicit hard constraints rather than post-generation cleanup. |
 
 I keep plenty of smaller repos too: coursework, experiments, model tooling, systems work, from-scratch implementations, and things I built mostly because I wanted to understand them.
 
