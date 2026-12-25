@@ -52,7 +52,7 @@ Both grew out of building ICE, but the larger question interested me more:
 | --- | --- |
 | **[ICE](https://github.com/Deepnar/ice-research)** | A local-first memory for AI chats. Every part has a switch, so each one can be measured instead of assumed. An installable version is being built. |
 | **[LSREP](https://github.com/Deepnar/lsrep)** | The test as a tool: connect any AI memory and see what it still gets right as the conversation grows and the facts change. The first check needs no model at all. |
-| **[Presentation Forge](https://github.com/Deepnar/presentation-forge)** | A self-hosted presentation and report generator with PPTX/DOCX export, deterministic themes, local-model support, BYOK providers, and a Docker-first setup. |
+| **[Presentation Forge](https://github.com/Deepnar/presentation-forge)** | A self-hosted presentation and report generator with PPTX/DOCX export, deterministic themes, local-model support, BYOK providers, and a Docker first setup. |
 
 I keep plenty of smaller repos too: coursework, experiments, model tooling, systems work, from-scratch implementations, and things I built mostly because I wanted to understand them.
 
